@@ -15,7 +15,7 @@ Open index.html in a web browser, or visit the deployed [GitHub Pages site](http
 
 ## Code
 
-Coming soon!
+The implementation of the proposed EUGB loss please see our [Repository](https://github.com/nazeng1224/EUGBLoss).
 
 ## Acknowledgments
 This page was built using the [Academic Project Page Template](https://github.com/eliahuhorwitz/Academic-project-page-template) which was adopted from the [Nerfies](https://nerfies.github.io/) project page.
